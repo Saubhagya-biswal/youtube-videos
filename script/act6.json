@@ -1,0 +1,34 @@
+[
+  {
+    "clip_id": "act6_clip01",
+    "act": 6,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: तो ये थी एनिमल सिटी की कहानी। पर असली कहानी तो अब शुरू होती है, आपके साथ।",
+    "visual_prompt_en": "On a festive city rooftop at night with string lights and long tables, a futuristic skyline behind, Chiku, Golu, Mimi and Robo-Puppy wave up toward the camera, small figures among a happy crowd of rabbits, foxes, badgers and friendly robots. Camera: Crane shot rising and pulling back from the rooftop. Lighting: Warm string lights below, deep blue starry sky. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Fading crowd cheer, gentle main theme"
+  },
+  {
+    "clip_id": "act6_clip02",
+    "act": 6,
+    "duration_seconds": 7,
+    "narration_hindi": "चीकू: हमारी तरफ़ से आपको और आपके पूरे परिवार को, नया साल दो हज़ार सत्ताईस बहुत-बहुत मुबारक!",
+    "visual_prompt_en": "High above a glowing futuristic city at night, large golden 3D letters reading \"Happy New Year 2027\" shine among the stars, fine gold dust drifting around them. Camera: Slow pull-back through the clouds, letters centred. Lighting: Radiant gold against deep blue night. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Sparkling reveal, bells, grand warm chord"
+  },
+  {
+    "clip_id": "act6_clip03",
+    "act": 6,
+    "duration_seconds": 7,
+    "narration_hindi": "गोलू: कहानी अच्छी लगी तो लाइक कीजिए, दोस्तों को भेजिए, और चैनल को सब्सक्राइब ज़रूर कीजिए!",
+    "visual_prompt_en": "Golu leans in from one side against a starry night sky, giving a cheerful thumbs-up beside a big glossy red bell-shaped button floating in the air. Camera: Medium close-up, friendly and centred. Lighting: Soft golden key light, starry blue background. Characters: Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Button pop, bell ding, playful theme"
+  },
+  {
+    "clip_id": "act6_clip04",
+    "act": 6,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: मिलते हैं अगली कहानी में। तब तक सीखते रहिए, बनाते रहिए, और मुस्कुराते रहिए। हैप्पी न्यू ईयर!",
+    "visual_prompt_en": "A vast peaceful starry sky above the tiny glowing lights of a futuristic city, one bright shooting star crossing over it. Camera: Very slow pull-back into the stars. Lighting: Deep blue and violet sky, faint golden city glow. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Soft wind, last piano notes, gentle fade"
+  }
+]

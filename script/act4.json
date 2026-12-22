@@ -1,0 +1,122 @@
+[
+  {
+    "clip_id": "act4_clip01",
+    "act": 4,
+    "duration_seconds": 9,
+    "narration_hindi": "नैरेटर: उस दिन के बाद शहर ने एक बात समझ ली। अकेला कोई हीरो नहीं होता, असली हीरो होती है टीम।",
+    "visual_prompt_en": "Animals and friendly rounded white robots walk side by side across a sunny futuristic city plaza with a sparkling fountain, high-fiving and carrying tools together. Camera: Wide tracking shot moving with the group. Lighting: Bright morning sun, fresh clean colours. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Footsteps, light claps, energetic drums"
+  },
+  {
+    "clip_id": "act4_clip02",
+    "act": 4,
+    "duration_seconds": 9,
+    "narration_hindi": "नैरेटर: ज़मीन के नीचे रोबोटिक हाथ पुराने पाइप ठीक करने लगे, और ऊपर से ऊदबिलाव इंजीनियर उन्हें रास्ता दिखाने लगे।",
+    "visual_prompt_en": "In a clean underground tunnel, two sleek robotic arms seal a large water pipe with glowing light while an otter engineer in a yellow helmet guides them using a hologram map. Camera: Medium-wide shot, slow slide along the pipe. Lighting: Blue weld glow, warm helmet lamp. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Servo motors, welding fizz, steady groove"
+  },
+  {
+    "clip_id": "act4_clip03",
+    "act": 4,
+    "duration_seconds": 7,
+    "narration_hindi": "नैरेटर: ट्रैफ़िक सेंटर में हिरन और खरगोश बड़ी-बड़ी स्क्रीन पर पूरे शहर की धड़कन देखते हैं।",
+    "visual_prompt_en": "A bright modern traffic control centre. A deer operator wearing a headset stands at a round console beside two rabbit engineers in blue work vests, all looking at a giant wall map of the city with flowing lines of light. Camera: Wide shot from behind, slow push to the displays. Lighting: Cyan screen glow, soft warm desk lamps. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Soft beeps, keyboard taps, cool electronic beat"
+  },
+  {
+    "clip_id": "act4_clip04",
+    "act": 4,
+    "duration_seconds": 7,
+    "narration_hindi": "नैरेटर: एक दिन एआई ने सुझाव दिया, पुल वाली सड़क बंद कर दो, ट्रैफ़िक तेज़ हो जाएगा।",
+    "visual_prompt_en": "Filling the whole frame, a modern traffic control room where the AI Agent hovers before a large glowing city map where one bridge road is highlighted in red, a deer with a headset listening closely. Camera: Medium shot, slow push to the highlighted road. Lighting: Red highlight in a cool cyan room. Characters: AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Notification tone, questioning synth note"
+  },
+  {
+    "clip_id": "act4_clip05",
+    "act": 4,
+    "duration_seconds": 7,
+    "narration_hindi": "नैरेटर: पर हिरन ने तुरंत रोक दिया। उसी सड़क से तो नन्हे बच्चे स्कूल जाते हैं!",
+    "visual_prompt_en": "In a modern traffic control room, a deer with a headset raises one hoof to say stop while a display beside it shows a row of little ducklings and bunnies with school bags crossing a bridge. Camera: Medium close-up, quick push to the deer. Lighting: Warm light from the school scene, cool room. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Music stops, children laughing in the distance"
+  },
+  {
+    "clip_id": "act4_clip06",
+    "act": 4,
+    "duration_seconds": 9,
+    "narration_hindi": "नैरेटर: एआई ने नया रास्ता बनाया, और हिरन ने उस पर मंज़ूरी की मुहर लगाई। तेज़ भी, और सुरक्षित भी।",
+    "visual_prompt_en": "In a modern traffic control room, a deer with a headset presses a big glowing green button as a new green route curves safely around a school on a hologram city map, the AI Agent glowing happily. Camera: Close-up of the button, tilt up to the map. Lighting: Fresh green light spreading over cyan. Characters: AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Firm click, success chime, music returns"
+  },
+  {
+    "clip_id": "act4_clip07",
+    "act": 4,
+    "duration_seconds": 9,
+    "narration_hindi": "रोबो-पप्पी: तो चीकू, असली बॉस कौन है? एआई, या हम?\nचीकू: बॉस कोई नहीं, सब साथी हैं। पर आखिरी फ़ैसला हमारा है।",
+    "visual_prompt_en": "Chiku and Robo-Puppy sit side by side on a park bench on a green hill above a futuristic city, talking, drones drifting in the distance. Camera: Medium two-shot from the front, slow push in. Lighting: Soft afternoon sun, green and gold tones. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Birds, gentle breeze, light marimba"
+  },
+  {
+    "clip_id": "act4_clip08",
+    "act": 4,
+    "duration_seconds": 6,
+    "narration_hindi": "चीकू: इसे ऐसे समझो। रैग है हमारी याददाश्त, जो सही जानकारी ढूँढकर लाती है।",
+    "visual_prompt_en": "On a green hill above a futuristic city, Chiku draws in the air and a hologram of a glowing brain made of tiny open books appears, one book sliding out toward the viewer. Camera: Medium shot, slow orbit around the hologram. Lighting: Cyan and gold hologram in soft daylight. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Page flick, sparkling tone, calm beat"
+  },
+  {
+    "clip_id": "act4_clip09",
+    "act": 4,
+    "duration_seconds": 6,
+    "narration_hindi": "चीकू: एआई एजेंट हैं हमारे हाथ, जो उस जानकारी से काम पूरा करते हैं।",
+    "visual_prompt_en": "On a green hill above a futuristic city, Chiku watches a hologram of two glowing hands of light building a small model bridge piece by piece, the AI Agent circling above it. Camera: Medium close-up of the hologram, slow slide. Lighting: Bright cyan hands, warm sunlight. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Building clicks, rising rhythm"
+  },
+  {
+    "clip_id": "act4_clip10",
+    "act": 4,
+    "duration_seconds": 8,
+    "narration_hindi": "चीकू: और हम? हम हैं दिल। हम सोचते हैं, सपने देखते हैं, और एक-दूसरे का दर्द समझते हैं।",
+    "visual_prompt_en": "On a green hill above a futuristic city, Chiku places a paw on the chest where a warm golden heart of light glows, Robo-Puppy leaning close with affection. Camera: Close-up, very slow push in. Lighting: Golden heart glow, soft sunset colours. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Soft heartbeat, tender strings"
+  },
+  {
+    "clip_id": "act4_clip11",
+    "act": 4,
+    "duration_seconds": 9,
+    "narration_hindi": "नैरेटर: अस्पताल में एजेंट ने दवाई का समय याद दिलाया, पर नन्हे हाथी का हाथ तो नर्स बिल्ली ने ही पकड़ा।",
+    "visual_prompt_en": "A bright cheerful clinic with plants and yellow walls. A kind cat nurse in a pale blue uniform and cap sits beside a smiling elephant patient with a bandaged trunk in a big armchair, holding the elephant's front foot, the AI Agent floating nearby beside a small clock hologram. Camera: Medium shot, slow push toward the two friends. Lighting: Soft morning window light, gentle cyan accent. Characters: AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Quiet monitor beep, tender piano"
+  },
+  {
+    "clip_id": "act4_clip12",
+    "act": 4,
+    "duration_seconds": 10,
+    "narration_hindi": "नैरेटर: खेतों में ड्रोन ने मिट्टी जाँची, रैग ने मौसम की पुरानी किताबें पढ़ीं, और किसान बैल ने तय किया कि क्या बोना है।",
+    "visual_prompt_en": "Green terraced fields at the edge of a futuristic city, a big friendly cartoon ox standing upright on two legs like a person, wearing a straw hat and farmer's dungarees, looking thoughtfully at seeds in its hoof while small drones scan the soil and hologram pages with weather symbols float above. Camera: Wide aerial shot descending to the farmer. Lighting: Rich golden sunlight, thin cyan scan lines. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Drone hum, birds, folk flute"
+  },
+  {
+    "clip_id": "act4_clip13",
+    "act": 4,
+    "duration_seconds": 8,
+    "narration_hindi": "गोलू: और मेरी बेकरी? अब मैं रोज़ एक नई रेसिपी बनाता हूँ, क्योंकि अब मेरे पास सोचने का समय है!",
+    "visual_prompt_en": "Inside a cozy futuristic bakery with a wooden counter, glass cake displays and round robotic ovens, Golu proudly presents a tray of colourful star-shaped pastries with a wide happy smile, the AI Agent handling glowing order cards in the background. Camera: Medium shot from the front, slow push in. Lighting: Warm amber light, sparkling sugar. Characters: Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Tray sizzle, happy hum, bouncy guitar"
+  },
+  {
+    "clip_id": "act4_clip14",
+    "act": 4,
+    "duration_seconds": 8,
+    "narration_hindi": "मीमी: रोबोट की रफ़्तार और हमारी समझ, जब दोनों मिलते हैं, तब मुश्किल काम भी आसान लगने लगते हैं।",
+    "visual_prompt_en": "On a sky bridge in a futuristic city, Mimi watches as a small robot and a squirrel fit the last glowing piece into a large round stained-glass window together. Camera: Medium-wide shot, slow rise to the window. Lighting: Colourful sunlight through stained glass. Characters: Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Glass clicks into place, swelling strings"
+  },
+  {
+    "clip_id": "act4_clip15",
+    "act": 4,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: और इसी तरह, एक-एक कदम साथ चलकर, जानवरों ने वो शहर बनाया जिसका कभी बस सपना देखा था।",
+    "visual_prompt_en": "Panoramic view of a futuristic animal city at sunset with green towers, clean river, drones, sky bridges and tiny figures of animals and robots together on every rooftop. Camera: Epic aerial wide shot, slow pull back. Lighting: Deep orange sunset, first neon lights turning on. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Full orchestra theme, distant cheerful city"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "clip_id": "act5_clip01",
+    "act": 5,
+    "duration_seconds": 10,
+    "narration_hindi": "नैरेटर: फिर आई जश्न की रात। पूरा शहर एक ही छत पर जमा था, और आसमान में रंगों की बारिश हो रही थी।",
+    "visual_prompt_en": "A festive city rooftop at night with string lights and long tables, a futuristic skyline behind, filled with celebrating animals and friendly robots, colourful fireworks blooming across the sky. Camera: Wide crane shot rising over the crowd. Lighting: Multicoloured firework light, warm string lights. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Fireworks, cheering, festive dhol beat"
+  },
+  {
+    "clip_id": "act5_clip02",
+    "act": 5,
+    "duration_seconds": 9,
+    "narration_hindi": "गोलू: रास्ता दो, रास्ता दो! पेश है नए साल का खास केक! डिज़ाइन एआई का, और स्वाद मेरी दादी का!",
+    "visual_prompt_en": "On a festive city rooftop at night with string lights and long tables, a futuristic skyline behind, Golu carries a magnificent glowing layered cake shaped like a futuristic city through a cheering crowd of animals. Camera: Low tracking shot moving back in front of the cake. Lighting: Candle glow, golden sparkles, firework flashes. Characters: Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Crowd gasps, sparklers, proud fanfare"
+  },
+  {
+    "clip_id": "act5_clip03",
+    "act": 5,
+    "duration_seconds": 8,
+    "narration_hindi": "रोबो-पप्पी: मुझे भी चाहिए! एक मिनट... मैं तो केक खा ही नहीं सकता!\nगोलू: तुम्हारे लिए बैटरी वाला कपकेक है!",
+    "visual_prompt_en": "On a festive city rooftop at night with string lights and long tables, a futuristic skyline behind, Golu bends down and offers a cupcake-shaped glowing blue battery to Robo-Puppy, whose eyes shine with joy. Camera: Low close two-shot. Lighting: Blue battery glow, warm string lights. Characters: Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Excited beeps, laughter, playful pizzicato"
+  },
+  {
+    "clip_id": "act5_clip04",
+    "act": 5,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: सब हँस पड़े। वही हिरन, वही खरगोश, वही छोटा हाथी, आज सब एक परिवार जैसे लग रहे थे।",
+    "visual_prompt_en": "On a festive city rooftop at night with string lights and long tables, a futuristic skyline behind, a deer, two rabbits, a little elephant, an otter in a yellow helmet and a tortoise laugh together around a long table sharing cake. Camera: Slow slide along the table, medium shot. Lighting: Warm candle and string light, soft bokeh. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Group laughter, plates, warm accordion"
+  },
+  {
+    "clip_id": "act5_clip05",
+    "act": 5,
+    "duration_seconds": 7,
+    "narration_hindi": "चीकू: मीमी दीदी, एक साल पहले सब डरते थे, कि एआई आएगा तो हमारा क्या होगा?",
+    "visual_prompt_en": "Chiku and Mimi stand at the quiet edge of a city rooftop at night, looking out over glowing towers, fireworks reflecting softly in their glasses. Camera: Medium two-shot from the side, slow push in. Lighting: Cool moonlight, distant firework colours. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Party noise fades, soft wind, quiet piano"
+  },
+  {
+    "clip_id": "act5_clip06",
+    "act": 5,
+    "duration_seconds": 10,
+    "narration_hindi": "मीमी: डर तब लगता है चीकू, जब हम किसी चीज़ को समझते नहीं। और जिसे समझ लिया, उससे दोस्ती हो जाती है।",
+    "visual_prompt_en": "At the edge of a city rooftop at night, Mimi speaks gently with one wing around Chiku, the AI Agent floating beside them like a small friendly lantern. Camera: Close-up of the owl, slow rack focus to the others. Lighting: Soft cyan lantern glow, silver moonlight. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Gentle breeze, tender strings"
+  },
+  {
+    "clip_id": "act5_clip07",
+    "act": 5,
+    "duration_seconds": 7,
+    "narration_hindi": "चीकू: और दोस्तों, ये बात सिर्फ़ हमारे शहर की नहीं है। ये बात आपकी भी है।",
+    "visual_prompt_en": "On a city rooftop at night, Chiku turns and looks directly into the camera with a warm sincere smile, fireworks softly blurred behind. Camera: Medium close-up, eye level, direct to camera. Lighting: Warm key light on the face, colourful bokeh. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Music opens up, hopeful piano"
+  },
+  {
+    "clip_id": "act5_clip08",
+    "act": 5,
+    "duration_seconds": 8,
+    "narration_hindi": "मीमी: भविष्य कोई ऐसी चीज़ नहीं जो बस आ जाती है। भविष्य वो है, जिसे हम मिलकर बनाते हैं।",
+    "visual_prompt_en": "On a city rooftop at night, Mimi looks directly into the camera with wise kind eyes, a hologram of a growing city rising from an open wing. Camera: Medium close-up, slow push in. Lighting: Golden key light, cyan hologram accents. Characters: Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Soft hologram hum, inspiring strings build"
+  },
+  {
+    "clip_id": "act5_clip09",
+    "act": 5,
+    "duration_seconds": 9,
+    "narration_hindi": "चीकू: तो इस साल एक नई चीज़ सीखिए। छोटा सा सवाल पूछिए, छोटा सा कुछ बनाइए, और गलती से मत घबराइए।",
+    "visual_prompt_en": "On a city rooftop at night, Chiku sits cross-legged beside a small homemade wobbly robot built from kitchen parts that waves at the camera, Robo-Puppy cheering it on. Camera: Low medium shot, gentle push in. Lighting: Warm string lights, tiny glowing robot eyes. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Wobbly servo sounds, bright ukulele"
+  },
+  {
+    "clip_id": "act5_clip10",
+    "act": 5,
+    "duration_seconds": 6,
+    "narration_hindi": "मीमी: भविष्य से डरो मत।\nचीकू: उसे बनाना सीखो!",
+    "visual_prompt_en": "On a city rooftop at night, Chiku and Mimi stand together facing the camera with confident smiles as a huge golden firework opens exactly behind them. Camera: Heroic low-angle two-shot, slow push in. Lighting: Brilliant golden backlight, cyan rim light. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Huge firework, full orchestra peak"
+  },
+  {
+    "clip_id": "act5_clip11",
+    "act": 5,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: और उस रात, आतिशबाज़ी से भी ज़्यादा चमक रही थी... सबकी आँखों में एक नई उम्मीद।",
+    "visual_prompt_en": "On a festive city rooftop at night with string lights and long tables, a futuristic skyline behind, Chiku, Golu, Mimi and Robo-Puppy stand arm in arm seen from the front, faces lit by fireworks, eyes shining with hope. Camera: Slow slide across the four faces, medium shot. Lighting: Shifting golden and cyan firework light. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Fireworks soften, emotional strings"
+  }
+]

@@ -1,0 +1,8 @@
+.env
+__pycache__/
+audio/
+video/
+output/
+images/
+characters/
+spend.json

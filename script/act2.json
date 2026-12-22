@@ -1,0 +1,122 @@
+[
+  {
+    "clip_id": "act2_clip01",
+    "act": 2,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: ये है गोलू की बेकरी। शहर का सबसे मीठा कोना... और आज सुबह, शहर का सबसे बड़ा हंगामा!",
+    "visual_prompt_en": "The front of a cozy futuristic bakery on a cobblestone street, a noisy crowd of rabbits, goats, a deer and an elephant squeezing through the door, bread rolls flying out of the window. Camera: Wide street-level shot, slow push toward the door. Lighting: Warm golden morning sun, amber glow from inside. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Crowd chatter, door bell ringing nonstop, comic tuba"
+  },
+  {
+    "clip_id": "act2_clip02",
+    "act": 2,
+    "duration_seconds": 8,
+    "narration_hindi": "गोलू: एक मिनट, एक मिनट! केक किसका था? और ये समोसे किसने मँगवाए? मैं तो समोसे बनाता ही नहीं!",
+    "visual_prompt_en": "Inside a cozy futuristic bakery with a wooden counter, glass cake displays and round robotic ovens, Golu stands behind the counter juggling cake boxes in both arms, covered in flour, looking left and right in panic while impatient animal customers wave paper slips. Camera: Medium shot at counter height, slight handheld shake. Lighting: Warm amber bakery lights, drifting flour dust. Characters: Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Overlapping voices, paper rustling, frantic strings"
+  },
+  {
+    "clip_id": "act2_clip03",
+    "act": 2,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: खरगोश को मिला हाथी वाला केक, और हाथी को मिला... बस एक छोटा सा बिस्कुट। वो भी आधा!",
+    "visual_prompt_en": "Inside a cozy futuristic bakery with a wooden counter, glass cake displays and round robotic ovens, a tiny white rabbit stares up at an enormous five-layer cake, while beside it a large grey elephant sadly looks at half a biscuit on the tip of its trunk. Camera: Symmetrical medium shot, both animals side by side. Lighting: Bright warm interior light, soft shadows. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Comic pause, single biscuit crunch, sad trombone"
+  },
+  {
+    "clip_id": "act2_clip04",
+    "act": 2,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: उधर ओवन से धुआँ, इधर फ़ोन की घंटी, और बीच में अकेले गोलू। दो हाथ, और सौ काम।",
+    "visual_prompt_en": "Inside a cozy futuristic bakery with a wooden counter, glass cake displays and round robotic ovens, Golu stands in the middle with a tray in one paw and a ringing phone in the other, grey smoke puffing from an oven behind and a tall pile of order slips toppling over. Camera: Slow half-orbit around the character, medium-wide shot. Lighting: Orange oven glow, hazy smoke, blinking red warning light. Characters: Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Phone ringing, oven alarm, ticking clock"
+  },
+  {
+    "clip_id": "act2_clip05",
+    "act": 2,
+    "duration_seconds": 8,
+    "narration_hindi": "गोलू: चीकू, मुझसे नहीं होगा यार। मुझे तो बस अच्छी ब्रेड बनानी थी, ये सब सँभालना नहीं आता।",
+    "visual_prompt_en": "In a quiet corner of a cozy futuristic bakery with a wooden counter, glass cake displays and round robotic ovens, Golu sits on a flour sack with drooping shoulders and sad eyes, holding a burnt loaf, while Chiku kneels beside with a kind paw on the bear's arm. Camera: Close two-shot at eye level, very slow push in. Lighting: Soft window light, gentle warm shadows. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Noise fades, soft lonely piano"
+  },
+  {
+    "clip_id": "act2_clip06",
+    "act": 2,
+    "duration_seconds": 8,
+    "narration_hindi": "चीकू: अरे गोलू भाई, तुम्हें कम काम नहीं, एक अच्छा साथी चाहिए। मिलो इनसे... तुम्हारा अपना एआई एजेंट!",
+    "visual_prompt_en": "Inside a cozy futuristic bakery with a wooden counter, glass cake displays and round robotic ovens, Chiku proudly holds out the tablet as the AI Agent rises from its screen in a swirl of light particles, Golu leaning back with wide amazed eyes. Camera: Low-angle medium shot, slow rise with the hologram. Lighting: Bright cyan hologram light against warm amber interior. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Magical shimmer, rising synth, soft chime"
+  },
+  {
+    "clip_id": "act2_clip07",
+    "act": 2,
+    "duration_seconds": 8,
+    "narration_hindi": "एआई एजेंट: नमस्ते गोलू जी! बताइए, आज का लक्ष्य क्या है?\nगोलू: बस... सबको सही ऑर्डर, सही समय पर मिल जाए!",
+    "visual_prompt_en": "Inside a cozy futuristic bakery with a wooden counter, glass cake displays and round robotic ovens, the AI Agent hovers at eye level in front of Golu, who shyly presses both paws together, a small glowing target symbol appearing between them. Camera: Close-up profile shot of the two facing each other. Lighting: Cyan glow on one side, warm amber on the other. Characters: Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Friendly electronic hum, curious marimba"
+  },
+  {
+    "clip_id": "act2_clip08",
+    "act": 2,
+    "duration_seconds": 9,
+    "narration_hindi": "चीकू: देखा? चैटबॉट सिर्फ़ बातें करता है। एजेंट लक्ष्य समझता है, योजना बनाता है, और फिर काम पर लग जाता है।",
+    "visual_prompt_en": "Inside a cozy futuristic bakery with a wooden counter, glass cake displays and round robotic ovens, Chiku points at three floating holographic icons in a row, a target, a checklist and a turning gear, linked by lines of light, the AI Agent hovering next to them. Camera: Medium shot, gentle pan along the icons. Lighting: Crisp cyan hologram light, warm blurred background. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Soft pops as icons appear, upbeat synth"
+  },
+  {
+    "clip_id": "act2_clip09",
+    "act": 2,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: सबसे पहले उसने सारे ऑर्डर पढ़े, एक-एक करके जाँचे, और हर ग्राहक के नाम से जोड़ दिए।",
+    "visual_prompt_en": "Inside a cozy futuristic bakery with a wooden counter, glass cake displays and round robotic ovens, dozens of paper order slips fly up and turn into neat glowing cards that line up in the air above calm animal customers, the AI Agent spinning at the centre. Camera: Wide shot from above the counter, slow crane up. Lighting: Cyan light trails over a warm interior. Characters: AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Paper flutter turning into digital clicks, driving rhythm"
+  },
+  {
+    "clip_id": "act2_clip10",
+    "act": 2,
+    "duration_seconds": 7,
+    "narration_hindi": "एआई एजेंट: ओवन नंबर दो ज़्यादा गरम है। तापमान बीस डिग्री कम कर रहा हूँ। अब ब्रेड नहीं जलेगी।",
+    "visual_prompt_en": "Close view of three round robotic ovens with glowing dials in a cozy futuristic bakery, the AI Agent hovering before the middle one as its light changes from angry red to calm gold and perfect loaves rise inside. Camera: Close-up, slow slide along the ovens. Lighting: Red light softening to warm gold, cyan accent. Characters: AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Descending beep, gentle oven hum, satisfying ding"
+  },
+  {
+    "clip_id": "act2_clip11",
+    "act": 2,
+    "duration_seconds": 7,
+    "narration_hindi": "नैरेटर: फिर उसने ड्रोन बुलाए, रास्ते चुने, और गरम-गरम डिब्बे निकल पड़े, सीधे ग्राहकों के घर।",
+    "visual_prompt_en": "A line of small rounded white delivery drones carrying ribboned bakery boxes lifts off from a bakery rooftop and spreads over a futuristic city along glowing cyan route lines. Camera: Sweeping aerial tracking shot behind the drones. Lighting: Bright late-morning sun, cyan route lines. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Drone hums in harmony, soaring strings"
+  },
+  {
+    "clip_id": "act2_clip12",
+    "act": 2,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: और जब एक ड्रोन रास्ते में अटका, तो एजेंट ने खुद देखा, खुद समझा, और दूसरा ड्रोन भेज दिया।",
+    "visual_prompt_en": "A small white delivery drone is tangled in colourful kite strings on a tower in a futuristic city while a second drone swoops in and gently takes over the bakery box, a cyan route line bending around the tower. Camera: Medium aerial shot, quick arc around the tower. Lighting: Clear blue sky, warm sun, cyan line glow. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Worried beep, swift whoosh, cheerful resolve"
+  },
+  {
+    "clip_id": "act2_clip13",
+    "act": 2,
+    "duration_seconds": 8,
+    "narration_hindi": "एआई एजेंट: गोलू जी, एक फ़ैसला आपका है। आज का खास केक कौन सा बनेगा?\nगोलू: गाजर वाला! दादी की रेसिपी से!",
+    "visual_prompt_en": "Inside a cozy futuristic bakery with a wooden counter, glass cake displays and round robotic ovens, the AI Agent shows three floating cake holograms while Golu lovingly holds up an old handwritten recipe card and points happily at the carrot cake. Camera: Medium close-up, slow push toward the recipe card. Lighting: Warm nostalgic golden light, soft cyan glow. Characters: Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Gentle music box, warm chuckle"
+  },
+  {
+    "clip_id": "act2_clip14",
+    "act": 2,
+    "duration_seconds": 9,
+    "narration_hindi": "चीकू: यही तो बात है! भागदौड़ एजेंट की, और स्वाद गोलू का। मशीन के पास दादी की रेसिपी वाला प्यार कहाँ!",
+    "visual_prompt_en": "Inside a cozy futuristic bakery with a wooden counter, glass cake displays and round robotic ovens, Chiku sits on the counter smiling warmly while Golu decorates a carrot cake by hand with great care, Robo-Puppy watching the cake with its head tilted. Camera: Medium-wide shot, slow slide past the cake in the foreground. Lighting: Honey-coloured light, soft highlights on icing. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Icing squeeze, warm acoustic guitar"
+  },
+  {
+    "clip_id": "act2_clip15",
+    "act": 2,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: दुकान में शांति, चेहरों पर मुस्कान, और महीनों बाद गोलू ने... आराम से बैठकर अपनी ही चाय पी।",
+    "visual_prompt_en": "Inside a cozy futuristic bakery with a wooden counter, glass cake displays and round robotic ovens, now tidy and calm, Golu sits by the window with a steaming cup of tea and closed happy eyes, content rabbit and badger customers enjoying cakes behind, the AI Agent glowing softly on the counter. Camera: Slow pull-back from close-up to wide. Lighting: Soft noon light through the window, cozy amber tones. Characters: Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Tea sip, quiet chatter, peaceful guitar ending"
+  }
+]

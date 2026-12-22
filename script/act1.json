@@ -1,0 +1,90 @@
+[
+  {
+    "clip_id": "act1_clip01",
+    "act": 1,
+    "duration_seconds": 9,
+    "narration_hindi": "नैरेटर: इकतीस दिसंबर, दो हज़ार छब्बीस की रात। एनिमल सिटी की हर छत पर बस एक ही सवाल था... कल कैसा होगा?",
+    "visual_prompt_en": "Night over Animal City, a futuristic city of rounded cozy towers with glowing windows and rooftop gardens. Small groups of animals in winter scarves, rabbits, deer and foxes, stand on the rooftops looking up at a dark starry sky as paper lanterns drift upward. Camera: Wide aerial establishing shot, slow forward glide just above the rooftops. Lighting: Deep blue moonlit night, warm amber windows, soft neon cyan signs reflecting on glass. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Soft night wind, distant crowd murmur, gentle piano with a quiet sense of wonder"
+  },
+  {
+    "clip_id": "act1_clip02",
+    "act": 1,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: घड़ी ने बारह बजाए, आसमान रोशनी से भर गया, और देखते ही देखते पुराना साल पीछे छूट गया।",
+    "visual_prompt_en": "A tall holographic clock tower in the central plaza of a futuristic animal city, its glowing hands meeting at twelve. Golden and cyan fireworks burst behind it, then stars streak across the sky in a fast time-lapse and the horizon begins to brighten. Camera: Low-angle shot looking up at the clock tower, slow push-in, time-lapse sky. Lighting: Bright firework flashes in gold and cyan, shifting to deep violet and the first orange line of dawn. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Deep clock chime, firework bursts, crowd cheer, rising orchestral swell"
+  },
+  {
+    "clip_id": "act1_clip03",
+    "act": 1,
+    "duration_seconds": 9,
+    "narration_hindi": "नैरेटर: और फिर निकली नए साल की पहली धूप। ये है दो हज़ार सत्ताईस की सुबह, और ये शहर अब पहले जैसा नहीं रहा।",
+    "visual_prompt_en": "The sun rises behind the skyline of a futuristic animal city. Golden light sweeps across glass towers covered in green plants, a clean river and curved sky bridges, while thin morning mist lifts and holographic street signs switch on one by one. Camera: Epic wide shot, slow crane up revealing the whole skyline. Lighting: Warm golden sunrise, long soft shadows, sun rays through mist, faint cyan hologram glow. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Birdsong, soft electronic chimes as holograms wake up, warm uplifting strings"
+  },
+  {
+    "clip_id": "act1_clip04",
+    "act": 1,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: यहाँ दूध वाला साइकिल से नहीं, हवा से आता है। ताज़ा दूध, गरम ब्रेड, सब कुछ सीधे आपकी खिड़की पर!",
+    "visual_prompt_en": "A small rounded white delivery drone with glowing cyan rotors carries a basket of milk bottles and fresh bread between city towers, then hovers beside a flower-filled balcony where a cheerful grey rabbit shopkeeper in a green woollen scarf reaches out to take the basket. Camera: Dynamic tracking shot following the drone from behind, easing into a medium shot at the balcony. Lighting: Bright golden morning sun, cyan rotor glow, soft warm light on the balcony flowers. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Light drone hum, glass bottles clinking, playful pizzicato strings"
+  },
+  {
+    "clip_id": "act1_clip05",
+    "act": 1,
+    "duration_seconds": 9,
+    "narration_hindi": "नैरेटर: सड़कें भी खुद चमकती हैं, क्योंकि सफ़ाई वाले रोबोट सूरज से पहले उठ जाते हैं। और हाँ, छुट्टी भी नहीं माँगते!",
+    "visual_prompt_en": "Three small round cleaning robots with spinning brushes and blue light strips glide in a line along a cobblestone street in a futuristic city, leaving a shiny wet path. A tortoise in a woollen cap steps aside and one robot politely tips its lid to the tortoise. Camera: Low tracking shot at street level, moving sideways with the robots. Lighting: Golden sunrise reflecting off wet cobblestones, soft blue robot lights, cozy shopfront glow. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Soft whirring brushes, a cute robot beep, bouncy light percussion"
+  },
+  {
+    "clip_id": "act1_clip06",
+    "act": 1,
+    "duration_seconds": 7,
+    "narration_hindi": "नैरेटर: और ये हैं हमारे चीकू। उम्र छोटी, दिमाग तेज़, और सवाल इतने, कि जवाब भी थक जाएँ!",
+    "visual_prompt_en": "Chiku leaps onto the railing of a high apartment balcony filled with potted plants and small gadgets, swipes a finger across the tablet so that tiny cyan holograms pop out of it, then grins with excitement. A futuristic city skyline glows in the background. Camera: Medium shot at eye level, quick playful push-in to a close-up of the face. Lighting: Warm golden sunrise as rim light, cyan hologram glow reflecting on the face. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Quick whoosh, sparkling hologram chimes, cheerful ukulele theme begins"
+  },
+  {
+    "clip_id": "act1_clip07",
+    "act": 1,
+    "duration_seconds": 9,
+    "narration_hindi": "चीकू: उठो रोबो-पप्पी! नए साल की पहली सुबह है, और तुम अभी तक चार्जिंग पर हो?\nरोबो-पप्पी: भौं भौं! बैटरी फुल, मूड भी फुल!",
+    "visual_prompt_en": "On a cozy high-rise balcony with potted plants, Robo-Puppy sleeps curled up on a round glowing charging pad. Chiku bends down and taps the pad, and Robo-Puppy springs awake, eyes lighting up, then spins in a happy circle with tail wagging. Camera: Medium two-shot from a low angle, slight handheld energy, gentle pan following the spin. Lighting: Soft golden morning light, blue pulse from the charging pad, warm glow from the open balcony door. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Power-up chime, playful robotic bark, small servo sounds, cheerful ukulele"
+  },
+  {
+    "clip_id": "act1_clip08",
+    "act": 1,
+    "duration_seconds": 8,
+    "narration_hindi": "चीकू: वो देखो, आसमान में! हैप्पी न्यू ईयर, दो हज़ार सत्ताईस! यार, ये तो सच में भविष्य जैसा लग रहा है।",
+    "visual_prompt_en": "Chiku and Robo-Puppy stand at the balcony railing, seen from behind, as a giant hologram forms from particles of light in the sky above the futuristic city and reads \"Happy New Year 2027\". Chiku points up at it while delivery drones fly past below. Camera: Over-the-shoulder wide shot, slow crane up from the two characters to the sky hologram. Lighting: Golden sunrise sky, brilliant cyan and gold hologram light falling on both characters. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Shimmering particle sounds, distant cheering, triumphant orchestral hit with bells"
+  },
+  {
+    "clip_id": "act1_clip09",
+    "act": 1,
+    "duration_seconds": 6,
+    "narration_hindi": "रोबो-पप्पी: चीकू, एक बात बताओ। ये सारे ड्रोन और रोबोट, इन्हें काम करना सिखाता कौन है?",
+    "visual_prompt_en": "Robo-Puppy sits on a plant-filled high-rise balcony, watches a delivery drone fly past, then tilts its head and looks up curiously at Chiku, who turns around with a knowing smile. Blurred futuristic towers in the background. Camera: Close-up of Robo-Puppy at its eye level, slow rack focus to Chiku behind. Lighting: Soft warm morning light, gentle blue glow from the LED eyes, creamy blurred background. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Curious robotic whine, passing drone hum, music softens to light marimba"
+  },
+  {
+    "clip_id": "act1_clip10",
+    "act": 1,
+    "duration_seconds": 9,
+    "narration_hindi": "चीकू: यही तो असली जादू है, दोस्त! इनके पीछे हैं एआई एजेंट्स, जो सिर्फ़ जवाब नहीं देते, काम पूरा करके दिखाते हैं।",
+    "visual_prompt_en": "On a sunny high-rise balcony, Chiku raises the tablet and a glowing 3D hologram of the city unfolds in the air, with bright lines of light linking tiny drones, robots and buildings to pulsing nodes. Robo-Puppy watches in amazement, light moving across its face. Camera: Slow half-orbit around the hologram, medium shot, both characters visible through it. Lighting: Neon cyan and blue hologram light in front, warm golden sun behind. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Hologram unfolding hum, soft data pulses, inspiring synth and strings build"
+  },
+  {
+    "clip_id": "act1_clip11",
+    "act": 1,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: तभी चीकू के टैबलेट पर एक घबराया हुआ मैसेज आया...\nगोलू: चीकू! जल्दी आओ! मेरी बेकरी में तूफ़ान आ गया है!",
+    "visual_prompt_en": "On a high-rise balcony, a red alert flashes on the tablet and a small flickering video-call hologram of Golu appears above it, covered in flour and waving both paws in panic as bread rolls fly past behind. Chiku stares wide-eyed and Robo-Puppy's antennas shoot straight up. Camera: Medium close-up, fast snap zoom onto the video-call hologram. Lighting: Pulsing red alert light over warm morning sun, flickering cyan hologram edges. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Urgent alert beeps, pans crashing over the call, music stops, then a comic suspense sting"
+  }
+]

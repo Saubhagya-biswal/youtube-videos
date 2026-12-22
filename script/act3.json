@@ -1,0 +1,154 @@
+[
+  {
+    "clip_id": "act3_clip01",
+    "act": 3,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: शहर के बीचोंबीच है एक जादुई लाइब्रेरी। यहाँ किताबें सिर्फ़ रखी नहीं जातीं, यहाँ किताबें चमकती हैं।",
+    "visual_prompt_en": "The grand entrance hall of a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, sunlight falling through a huge glass dome onto endless spiral shelves, a few owls and foxes reading at round tables. Camera: Epic wide shot, slow crane down from the dome. Lighting: Golden sun shafts mixed with cyan node glow. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Deep airy reverb, soft choir, page flutters"
+  },
+  {
+    "clip_id": "act3_clip02",
+    "act": 3,
+    "duration_seconds": 9,
+    "narration_hindi": "नैरेटर: और इसकी रखवाली करती हैं मीमी। शहर की सबसे समझदार डेटा साइंटिस्ट, जिन्हें हर पन्ने का पता मालूम है।",
+    "visual_prompt_en": "Inside a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, Mimi glides down between the shelves with wings spread wide and lands gracefully on a brass reading stand. Camera: Low-angle shot following the landing. Lighting: Warm lamp light, cyan sparkles around the wings. Characters: Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Soft wing beats, elegant harp"
+  },
+  {
+    "clip_id": "act3_clip03",
+    "act": 3,
+    "duration_seconds": 8,
+    "narration_hindi": "चीकू: मीमी दीदी, ये पन्ने हवा में घुलकर तारे क्यों बन रहे हैं?\nमीमी: ये तारे नहीं चीकू, ये मतलब हैं।",
+    "visual_prompt_en": "Inside a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, pages lift from an open book and dissolve into glowing points of light, Chiku reaching up toward them in wonder while Mimi watches with a gentle smile. Camera: Medium two-shot, slow tilt up with the rising lights. Lighting: Cyan and gold particles lighting both faces. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Paper dissolving into chimes, wondrous pads"
+  },
+  {
+    "clip_id": "act3_clip04",
+    "act": 3,
+    "duration_seconds": 8,
+    "narration_hindi": "मीमी: हर पन्ने का मतलब नंबरों में बदलकर यहाँ रखा जाता है। इसी को कहते हैं, वेक्टर डेटाबेस।",
+    "visual_prompt_en": "Inside a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, a page turns into a stream of tiny glowing digits that flows into a bright round node, joining a huge galaxy-like network of nodes, Mimi pointing at it with one wing. Camera: Wide shot, slow push into the network. Lighting: Deep blue space with cyan and violet nodes. Characters: Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Data stream sparkle, calm electronic pulse"
+  },
+  {
+    "clip_id": "act3_clip05",
+    "act": 3,
+    "duration_seconds": 7,
+    "narration_hindi": "मीमी: जिनका मतलब मिलता-जुलता है, वो पास-पास रहते हैं। देखो, पानी, नदी और पाइप, तीनों पड़ोसी हैं।",
+    "visual_prompt_en": "Inside a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, three glowing nodes float close together, holding small icons of a water drop, a river and a pipe, joined by bright lines, while a node with a cake icon floats far away; Chiku and Mimi look on. Camera: Close-up of the nodes, slow rack focus to the characters. Lighting: Bright cyan cluster, dark blue surroundings. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Three matching notes, one distant playful note"
+  },
+  {
+    "clip_id": "act3_clip06",
+    "act": 3,
+    "duration_seconds": 10,
+    "narration_hindi": "नैरेटर: तभी अचानक पूरे शहर के नल सूख गए। फव्वारे रुक गए, और हर घर से एक ही आवाज़ आई... पानी कहाँ गया?",
+    "visual_prompt_en": "The central plaza of a futuristic animal city, its grand fountain suddenly dry, worried rabbits, goats and foxes holding empty buckets around it, red warning holograms above the buildings. Camera: High wide shot, slow descent toward the fountain. Lighting: Sun dimmed by clouds, pulsing red warning light. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Water sputters out, silence, tense low drone"
+  },
+  {
+    "clip_id": "act3_clip07",
+    "act": 3,
+    "duration_seconds": 6,
+    "narration_hindi": "गोलू: मीमी जी! बेकरी में एक बूँद पानी नहीं है! आटा गूँथूँ तो कैसे गूँथूँ?",
+    "visual_prompt_en": "Golu bursts through the tall doors of a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, holding an upside-down empty bucket and a bowl of dry flour, looking desperate. Camera: Medium-wide shot, quick push in. Lighting: Bright doorway light behind, cool cyan interior. Characters: Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Doors slam open, running steps, comic tension"
+  },
+  {
+    "clip_id": "act3_clip08",
+    "act": 3,
+    "duration_seconds": 7,
+    "narration_hindi": "नैरेटर: घबराहट में सबने एक साधारण एआई से पूछ लिया। और जवाब आया, पूरे आत्मविश्वास के साथ।",
+    "visual_prompt_en": "A crowd of worried animals surrounds a boxy grey talking kiosk robot with a big overconfident pixel smile in a futuristic city plaza, the kiosk pointing firmly to one side with a mechanical arm. Camera: Medium shot from within the crowd, slow push to the kiosk. Lighting: Cold white screen light, red warning glow. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Crowd murmur, cheap cheerful jingle"
+  },
+  {
+    "clip_id": "act3_clip09",
+    "act": 3,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: उसने कहा, उत्तर वाला लाल वाल्व खोल दो। सबने खोला... और पानी निकला सीधे चौराहे के बीच!",
+    "visual_prompt_en": "A huge jet of water bursts from the ground in the middle of a futuristic city crossroads beside an open red valve, soaking surprised goats, foxes and a tortoise with an umbrella. Camera: Wide low-angle shot, fast pull back. Lighting: Bright daylight, sparkling water, small rainbow. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Loud water burst, screams, slapstick brass"
+  },
+  {
+    "clip_id": "act3_clip10",
+    "act": 3,
+    "duration_seconds": 8,
+    "narration_hindi": "चीकू: पर वो तो इतने यकीन से बोल रहा था!\nमीमी: यकीन और सच, दो अलग चीज़ें हैं चीकू।",
+    "visual_prompt_en": "Inside a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, Chiku stands dripping wet with a confused face while Mimi calmly offers a towel with one wing. Camera: Close two-shot at eye level. Lighting: Soft warm lamp light, cool blue background. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Water dripping, quiet thoughtful piano"
+  },
+  {
+    "clip_id": "act3_clip11",
+    "act": 3,
+    "duration_seconds": 9,
+    "narration_hindi": "मीमी: जब एआई को जवाब नहीं पता होता, तो कभी-कभी वो अंदाज़े से कहानी बना देता है। इसे कहते हैं हैलुसिनेशन।",
+    "visual_prompt_en": "Inside a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, a hologram of a boxy grey kiosk robot builds a wobbly city map out of clouds and question marks that is already falling apart, Mimi explaining beside it. Camera: Medium shot, slow slide past the crumbling map. Lighting: Misty violet hologram light, warm rim light. Characters: Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Dreamy warped synth, puffs of air"
+  },
+  {
+    "clip_id": "act3_clip12",
+    "act": 3,
+    "duration_seconds": 7,
+    "narration_hindi": "मीमी: इसका इलाज है रैग। यानी पहले सही जानकारी खोजो, फिर उसी को पढ़कर जवाब दो।",
+    "visual_prompt_en": "Inside a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, Mimi spreads both wings as a glowing path appears in the air with three stations in a row, a magnifying glass, an open book and a speech bubble. Camera: Heroic low-angle shot, slow rise. Lighting: Bright gold and cyan light bursting from behind. Characters: Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Powerful whoosh, hopeful strings swell"
+  },
+  {
+    "clip_id": "act3_clip13",
+    "act": 3,
+    "duration_seconds": 6,
+    "narration_hindi": "चीकू: अच्छा! मतलब बंद किताब वाली परीक्षा नहीं, खुली किताब वाली परीक्षा!\nमीमी: बिल्कुल सही पकड़े!",
+    "visual_prompt_en": "Inside a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, Chiku jumps with joy holding a big open book overhead while Mimi nods proudly from a brass reading stand. Camera: Medium shot, playful upward tilt with the jump. Lighting: Warm golden light from the open book. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Bright bell, cheerful ukulele"
+  },
+  {
+    "clip_id": "act3_clip14",
+    "act": 3,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: मीमी ने सवाल पूछा, और रोशनी की एक लहर लाखों पन्नों के बीच से दौड़ती हुई निकल गई।",
+    "visual_prompt_en": "Inside a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, Mimi touches a glowing crystal desk and a ring of golden light races outward through millions of floating pages and nodes. Camera: Extreme wide shot, fast flight following the light. Lighting: Golden wave through deep blue and cyan. Characters: Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Energy surge, rushing pages, racing percussion"
+  },
+  {
+    "clip_id": "act3_clip15",
+    "act": 3,
+    "duration_seconds": 8,
+    "narration_hindi": "नैरेटर: और फिर मिला वो असली नक्शा। चालीस साल पुराना, शहर की पानी की लाइनों का, एकदम सही नक्शा।",
+    "visual_prompt_en": "Inside a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, an old rolled blueprint unrolls in mid-air inside a beam of golden light, showing fine blue lines of water pipes, Chiku and Mimi gazing at it in awe. Camera: Over-the-shoulder shot, slow push to the blueprint. Lighting: Golden spotlight, floating dust, blue ink glow. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Old paper unrolling, triumphant soft choir"
+  },
+  {
+    "clip_id": "act3_clip16",
+    "act": 3,
+    "duration_seconds": 7,
+    "narration_hindi": "एआई एजेंट: नक्शे के पन्ना नंबर बारह के अनुसार, खराबी पुराने पुल के नीचे, नीले वाल्व में है।",
+    "visual_prompt_en": "Inside a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, the AI Agent hovers over an old blueprint spread on a table, shining a thin beam onto a small blue valve drawn beneath an old stone bridge. Camera: Top-down close-up, slow zoom to the marked point. Lighting: Focused cyan beam on warm yellowed paper. Characters: AI Agent is a small floating holographic assistant, a palm-sized translucent cyan orb with two simple friendly glowing eyes and a thin ring of light around it. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Precise locating ping, confident pulse"
+  },
+  {
+    "clip_id": "act3_clip17",
+    "act": 3,
+    "duration_seconds": 8,
+    "narration_hindi": "चीकू: इस बार इसने बताया भी कि जवाब कहाँ से मिला!\nमीमी: हाँ, सबूत के साथ जवाब। यही भरोसा है।",
+    "visual_prompt_en": "Inside a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, Chiku points excitedly at a glowing line that links a hologram answer card back to a page of an old blueprint, Mimi nodding calmly. Camera: Medium two-shot with the glowing line across the frame. Lighting: Balanced warm gold and cyan. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Soft confirming chime, warm strings"
+  },
+  {
+    "clip_id": "act3_clip18",
+    "act": 3,
+    "duration_seconds": 9,
+    "narration_hindi": "नैरेटर: टीम पुल के नीचे पहुँची, नीला वाल्व घूमा, एक पल की खामोशी... और फिर पूरे शहर में पानी लौट आया!",
+    "visual_prompt_en": "Under an old stone bridge in a futuristic city, Golu turns a big blue valve with full strength while Chiku and Robo-Puppy cheer, clear water rushing through glass pipes toward the city. Camera: Wide shot, slow rise from the valve to the city. Lighting: Sunlight reflecting off water onto the stone arch. Characters: Chiku is a small, energetic brown monkey wearing futuristic cyan-rimmed smart glasses and holding a slim glowing glass tablet. Golu is a friendly, slightly chubby brown bear wearing a crisp white baker's apron and a white chef hat, with a warm, expressive face. Robo-Puppy is a sleek white-and-blue robotic companion dog with glowing blue LED eyes and hovering ear antennas. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Valve creaks, silence, rushing water, joyful orchestra"
+  },
+  {
+    "clip_id": "act3_clip19",
+    "act": 3,
+    "duration_seconds": 9,
+    "narration_hindi": "मीमी: याद रखना, अच्छा एआई वो नहीं जो सब कुछ जानता हो। अच्छा एआई वो है, जो सही जगह ढूँढना जानता हो।",
+    "visual_prompt_en": "On a balcony of a vast futuristic digital library with towering curved bookshelves and glowing cyan data nodes floating in the air, Mimi looks out wisely over the city as its fountains spring back to life in the evening sun. Camera: Close-up in profile, slow pull-back to reveal the city. Lighting: Golden late-afternoon light, soft cyan sparkle. Characters: Mimi is a wise, sleek snowy owl with a stylized cartoon design, a soft rounded face, large gentle amber eyes, a small beak and a kind smile, wearing big round brass spectacles that frame both eyes and a minimalist indigo vest. Style: Pixar/Disney-inspired realistic 3D animation, detailed fur and fabric, futuristic cyberpunk-meets-cozy city, warm golden light mixed with neon cyan and blue holograms, volumetric light, shallow depth of field, 16:9 landscape. No subtitles, no captions, no spoken dialogue.",
+    "audio_cue": "Distant fountains, reflective piano"
+  }
+]
